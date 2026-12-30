@@ -248,6 +248,21 @@ fun DetailHero(
                     )
                 }
 
+                // A restrained side vignette adds cinematic contrast without obscuring artwork.
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .background(
+                            Brush.horizontalGradient(
+                                colors = listOf(
+                                    Color.Black.copy(alpha = 0.18f),
+                                    Color.Transparent,
+                                    Color.Black.copy(alpha = 0.18f),
+                                ),
+                            ),
+                        ),
+                )
+
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
