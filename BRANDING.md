@@ -33,6 +33,10 @@ Initial visual system for the VYBE iPhone app.
 - **Profiles:** profile switching and profile-specific activity.
 - **Player:** clean playback controls, subtitle selection, and source selection where supported.
 
-## Implementation note
+## Implementation status
 
-These are framework-independent design tokens. Map them into the existing Nuvio theme system after the upstream source is imported and its theme architecture is inspected.
+The palette is mapped into the shared Compose theme system in `composeApp/src/commonMain/kotlin/com/nuvio/app/core/ui/ThemeColors.kt`. The VYBE violet theme is selected as the default in the theme access and settings repositories. The iOS launch background, accent color, launch symbol, and app display name also use the VYBE identity.
+
+Existing Nuvio package names, internal identifiers, and integration callback schemes are intentionally retained where changing them could break compatibility. User-facing product labels should use VYBE when referring to the app itself; third-party service names and upstream attribution should remain accurate.
+
+This is a visual rebrand of the imported GPL-3.0 codebase, not a completed native iOS build. Build and runtime verification still require macOS and Xcode.
