@@ -132,6 +132,9 @@ fun NuvioNavigationBar(
     val collapsedHorizontalPadding = 58.dp
     val horizontalPadding = expandedHorizontalPadding + (collapsedHorizontalPadding - expandedHorizontalPadding) * (1f - labelFraction)
 
+    // Use the active theme surface so the floating pill follows VYBE's palette.
+    val navigationSurface = MaterialTheme.themePalette.backgroundElevated
+
     // Outer container — no background, just safe padding
     Box(
         modifier = modifier
@@ -153,7 +156,7 @@ fun NuvioNavigationBar(
                     Modifier
                 },
             )
-            .background(Color(0xFF1C1C1E).copy(alpha = if (hazeState != null) 0.55f else 0.82f))
+            .background(navigationSurface.copy(alpha = if (hazeState != null) 0.72f else 0.94f))
 
         Box(modifier = pillModifier) {
             Row(
