@@ -273,6 +273,22 @@ fun HomeHeroSection(
                         ),
                 )
 
+                // Subtle side vignette keeps hero artwork readable across bright posters,
+                // while preserving the cinematic full-bleed presentation.
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .background(
+                            Brush.horizontalGradient(
+                                colors = listOf(
+                                    Color.Black.copy(alpha = 0.22f),
+                                    Color.Transparent,
+                                    Color.Black.copy(alpha = 0.22f),
+                                ),
+                            ),
+                        ),
+                )
+
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
