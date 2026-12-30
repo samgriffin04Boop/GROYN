@@ -1,6 +1,6 @@
 # VYBE
 
-A premium, dark-mode media discovery and playback app for iPhone, built on the open-source Nuvio Mobile project.
+A premium, dark-mode media discovery and playback app for **iPhone and iPad**, built on the open-source Nuvio Mobile project.
 
 > **Brand:** VYBE  
 > **Repository:** GROYN  
@@ -18,6 +18,15 @@ VYBE uses a premium black-and-purple visual identity:
 - Cinematic artwork, restrained gradients, subtle violet glow, and minimal navigation
 
 See [BRANDING.md](./BRANDING.md) for the initial design tokens.
+
+## Universal Apple app
+
+VYBE is being developed as one universal iOS app for iPhone and iPad:
+
+- The Xcode target includes both iPhone and iPad device families (`TARGETED_DEVICE_FAMILY = "1,2"`).
+- The iOS navigation layer distinguishes iPhone from iPad and uses a tablet-specific floating tab-bar presentation on iPad.
+- The same app codebase and feature set will be used across both device types.
+- Layouts and playback controls must be checked on real iPhone and iPad screen sizes before release.
 
 ## Product direction
 
@@ -37,13 +46,13 @@ The upstream source is imported from the `cmp-rewrite` branch of Nuvio Mobile. P
 
 ## Development status
 
-The Nuvio Mobile foundation is present on the `import/nuvio-mobile-cmp-rewrite` branch. VYBE theme colours, app display name, launch-screen styling, and initial cinematic home/detail treatments have been applied. No iOS build has been produced or tested yet.
+The Nuvio Mobile foundation is present on the `import/nuvio-mobile-cmp-rewrite` branch. VYBE theme colours, app display name, launch-screen styling, and initial cinematic home/detail treatments have been applied. The Xcode project is configured for both iPhone and iPad. No iOS build has been produced or tested yet.
 
 The upstream project uses Kotlin Multiplatform and Compose Multiplatform. iOS builds require macOS and Xcode.
 
 ## Next milestones
 
 1. Finish the VYBE app icon and audit remaining user-facing Nuvio branding.
-2. Refine the home catalogue, poster cards, navigation, and movie/series detail experience.
+2. Refine the home catalogue, poster cards, navigation, and movie/series detail experience for phone and tablet layouts.
 3. Audit the upstream GPL-3.0 notices and bundled assets before distribution.
-4. Build and test the iOS app in Xcode on macOS, then install it on an iPhone.
+4. Build and test the iOS app in Xcode on macOS, then distribute beta builds through TestFlight for iPhone and iPad testing.
