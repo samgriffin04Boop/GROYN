@@ -33,6 +33,9 @@ VYBE is being developed as one universal iOS app for iPhone and iPad:
 - Discover movies and TV shows.
 - Search and browse a media catalogue.
 - Play media from sources the user is authorised to access.
+- Save compatible source downloads for offline viewing, where the source permits downloading.
+- Import personal video files through the iOS/iPadOS Files picker and manage them in one Downloads library.
+- Offer Data Saver, Standard, and High download choices when a source exposes matching downloadable versions; do not imply that VYBE can shrink a protected or single fixed-quality stream.
 - Support profiles, watchlists, viewing history, continue watching, subtitles, and playback controls.
 - Preserve the underlying Nuvio media functionality where appropriate.
 
@@ -55,4 +58,5 @@ The upstream project uses Kotlin Multiplatform and Compose Multiplatform. iOS bu
 1. Finish the VYBE app icon and audit remaining user-facing Nuvio branding.
 2. Refine the home catalogue, poster cards, navigation, and movie/series detail experience for phone and tablet layouts.
 3. Audit the upstream GPL-3.0 notices and bundled assets before distribution.
-4. Build and test the iOS app in Xcode on macOS, then distribute beta builds through TestFlight for iPhone and iPad testing.
+4. Add and test personal video imports and source-supported download quality selection in the shared Downloads library.
+5. Build and test the iOS app in Xcode on macOS, then distribute beta builds through TestFlight for iPhone and iPad testing.
