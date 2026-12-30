@@ -4,7 +4,7 @@ A premium, dark-mode media discovery and playback app for iPhone, built on the o
 
 > **Brand:** VYBE  
 > **Repository:** GROYN  
-> **Status:** Project setup / source import pending
+> **Status:** Upstream source imported; VYBE visual rebrand in progress; iOS build not yet verified
 
 ## Design direction
 
@@ -33,17 +33,17 @@ VYBE does not aim to bypass commercial streaming services' access controls or pl
 
 This project is intended to be based on [Nuvio Mobile](https://github.com/NuvioMedia/NuvioMobile), which is licensed under **GNU GPL-3.0**.
 
-When the Nuvio source is imported, retain its copyright notices and licence files, identify VYBE modifications, and make the complete corresponding source available under GPL-3.0 when distributing covered builds. This repository's source import and licence audit are still pending; do not treat this setup commit as a complete app implementation.
+The upstream source is imported from the `cmp-rewrite` branch of Nuvio Mobile. Preserve its copyright notices and licence files, identify VYBE modifications, and make the complete corresponding source available under GPL-3.0 when distributing covered builds. Review the upstream licence and all bundled assets before distributing builds.
 
 ## Development status
 
-This is the initial VYBE project scaffold. The upstream Nuvio Mobile source has not yet been copied into this repository, and no iOS build has been produced yet.
+The Nuvio Mobile foundation is present on the `import/nuvio-mobile-cmp-rewrite` branch. VYBE theme colours, app display name, launch-screen styling, and initial cinematic home/detail treatments have been applied. No iOS build has been produced or tested yet.
 
 The upstream project uses Kotlin Multiplatform and Compose Multiplatform. iOS builds require macOS and Xcode.
 
 ## Next milestones
 
-1. Import the Nuvio Mobile source into this separate repository while preserving its GPL-3.0 notices and history/attribution as practical.
-2. Audit the app structure and identify the branding, navigation, theme, and asset entry points.
-3. Apply VYBE's black-and-purple theme and replace Nuvio-facing branding.
-4. Build and test the iOS app in Xcode.
+1. Finish the VYBE app icon and audit remaining user-facing Nuvio branding.
+2. Refine the home catalogue, poster cards, navigation, and movie/series detail experience.
+3. Audit the upstream GPL-3.0 notices and bundled assets before distribution.
+4. Build and test the iOS app in Xcode on macOS, then install it on an iPhone.
