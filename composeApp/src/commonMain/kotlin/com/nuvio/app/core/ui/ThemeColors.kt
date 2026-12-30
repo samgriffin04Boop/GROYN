@@ -117,14 +117,15 @@ object ThemeColors {
     )
 
     val Violet = ThemeColorPalette(
-        secondary = Color(0xFF8E24AA),
-        secondaryVariant = Color(0xFF6A1B9A),
-        nativeAccentHex = "#8E24AA",
-        focusRing = Color(0xFFAB47BC),
-        focusBackground = Color(0xFF2D1A3D),
-        background = Color(0xFF0D0D0F),
-        backgroundElevated = Color(0xFF1A1A1E),
-        backgroundCard = Color(0xFF1F1A24),
+        secondary = Color(0xFF7938E8),
+        secondaryVariant = Color(0xFF5421A8),
+        accentGradient = listOf(Color(0xFF5421A8), Color(0xFF7938E8), Color(0xFFB58AFF)),
+        nativeAccentHex = "#7938E8",
+        focusRing = Color(0xFFB58AFF),
+        focusBackground = Color(0xFF241A33),
+        background = Color(0xFF09070F),
+        backgroundElevated = Color(0xFF191323),
+        backgroundCard = Color(0xFF241A33),
     )
 
     val Emerald = ThemeColorPalette(
